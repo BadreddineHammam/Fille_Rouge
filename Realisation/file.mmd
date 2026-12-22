@@ -1,0 +1,57 @@
+```mermaid
+flowchart TD
+    V[Vision Produit] --> B[Product Backlog]
+    P[Personas] --> B
+    PO[Product Owner] -->|Valide les besoins et les priorités| B
+
+    B --> F[User Story]
+    F --> F1[En tant que utilisateur]
+    F --> F2[Je veux réaliser une action]
+    F --> F3[Afin d'obtenir un bénéfice]
+
+    F1 --> I[La méthode INVEST vérifie la qualité]
+    F2 --> I
+    F3 --> I
+
+    I --> IND[I - Indépendante]
+    IND --> IND1[Peut être développée seule]
+    IND --> IND2[Limite les dépendances avec les autres User Stories]
+
+    I --> NEG[N - Négociable]
+    NEG --> NEG1[La solution peut être discutée]
+    NEG --> NEG2[Le besoin reste plus important que les détails]
+
+    I --> VAL[V - Valuable ou Valeur]
+    VAL --> VAL1[Apporte un avantage à l'utilisateur]
+    VAL --> VAL2[Exemple : lire un article publié]
+
+    I --> EST[E - Estimable]
+    EST --> EST1[L'équipe peut prévoir l'effort]
+    EST --> EST2[Story Points : 1, 2, 3, 5, 8]
+
+    I --> PET[S - Petite]
+    PET --> PET1[Assez petite pour un Sprint]
+    PET --> PET2[Peut être découpée si elle est trop grande]
+
+    I --> TEST[T - Testable]
+    TEST --> TEST1[Possède des critères d'acceptation]
+    TEST --> TEST2[On peut vérifier si elle est terminée]
+
+    IND2 --> OK[Une User Story de qualité]
+    NEG2 --> OK
+    VAL2 --> OK
+    EST2 --> OK
+    PET2 --> OK
+    TEST2 --> OK
+
+    OK --> SP[Prioriser avec MoSCoW]
+    SP --> M1[Must Have : indispensable]
+    SP --> M2[Should Have : important]
+    SP --> M3[Could Have : facultatif]
+    SP --> M4[Won't Have : non prévu]
+    M1 --> AC[Préparer les critères d'acceptation]
+    M2 --> AC
+    M3 --> AC
+    M4 --> AC
+    AC --> SPRINT[Prête pour le Sprint Planning]
+```

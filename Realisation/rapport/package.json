@@ -1,0 +1,17 @@
+{
+  "name": "rapport-reseau-social-professionnel",
+  "version": "1.0.0",
+  "description": "Compilation modulaire du rapport de projet pour le réseau social professionnel",
+  "main": "concat-chapitres.js",
+  "scripts": {
+    "build": "node concat-chapitres.js --output rapport-blog.md --title \"Rapport de Projet : Réseau social professionnel\""
+  },
+  "keywords": [
+    "solicode",
+    "reseau-social-professionnel",
+    "rapport",
+    "markdown"
+  ],
+  "author": "Solicode Tanger",
+  "license": "ISC"
+}
